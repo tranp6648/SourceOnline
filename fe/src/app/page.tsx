@@ -1,19 +1,6 @@
-import { Libre_Baskerville, Plus_Jakarta_Sans } from "next/font/google";
 import LoginForm from "@/components/login/LoginForm";
 import NetworkGraphic from "@/components/login/NetworkGraphic";
 import ChartsGraphic from "@/components/login/ChartsGraphic";
-
-const display = Libre_Baskerville({
-  subsets: ["latin"],
-  weight: ["700"],
-  variable: "--font-login-display",
-});
-
-const body = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-login-body",
-});
 
 export const metadata = {
   title: "Sign In | LearnHub",
@@ -23,8 +10,11 @@ export const metadata = {
 export default function LoginPage() {
   return (
     <div
-      className={`${display.variable} ${body.variable} ${body.className} relative min-h-screen overflow-hidden`}
-      style={{ backgroundColor: "#F5F5ED" }}
+      className="relative min-h-screen overflow-hidden"
+      style={{
+        backgroundColor: "#F5F5ED",
+        fontFamily: "var(--font-login-body), system-ui, sans-serif",
+      }}
     >
       {/* Dot grid */}
       <div

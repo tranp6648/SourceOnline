@@ -3,6 +3,12 @@
 @source "../app/**/*.tsx";
 
 @variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-login-display: "Libre Baskerville", Georgia, serif;
+  --font-login-body: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;

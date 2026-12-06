@@ -23,7 +23,7 @@ export default function LoginForm() {
       <div className="mb-8 text-center">
         <h1
           className="text-[28px] sm:text-[32px] font-bold text-[#800000] tracking-tight leading-tight"
-          style={{ fontFamily: "var(--font-login-display), Georgia, serif" }}
+          style={{ fontFamily: "var(--font-login-display)" }}
         >
           Welcome back!
         </h1>
