@@ -46,6 +46,13 @@ public class User {
     @Builder.Default
     private AccountStatus accountStatus = AccountStatus.PENDING_VERIFY;
 
+    @Column(
+            name = "keycloak_user_id",
+            unique = true,
+            length = 100
+    )
+    private String keycloakUserId;
+
     @OneToMany(mappedBy = "user",cascade = CascadeType.ALL,orphanRemoval = true)
     @Builder.Default
     private Set<UserRole> userRoles = new HashSet<>();
